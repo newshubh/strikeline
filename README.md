@@ -2,7 +2,18 @@
 <img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
 </div>
 
-# Run and deploy your AI Studio app
+# STRIKELINE
+
+**Play now (solo, in your browser):** https://newshubh.github.io/strikeline/
+
+The GitHub Pages build is a **static, solo-vs-bot** version. Friends/party, accounts, DMs and multiplayer need the Express + WebSocket server below, so run it locally for full multiplayer:
+
+```bash
+npm install
+npm run dev   # http://localhost:3000
+```
+
+## Run and deploy your AI Studio app
 
 This contains everything you need to run your app locally.
 
